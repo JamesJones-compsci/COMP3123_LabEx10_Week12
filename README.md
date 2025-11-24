@@ -23,7 +23,7 @@ and how they work together with JWT-based authentication.
 
 ## Why Redux and JWT Matter (Industry Context)
 
-### 🔐 JWT Authentication  
+### JWT Authentication  
 JWT is used across the software industry for stateless authentication in single-page applications, mobile apps, REST APIs, and microservices. It allows a backend to:
 
 - Verify the identity of clients securely  
@@ -32,7 +32,7 @@ JWT is used across the software industry for stateless authentication in single-
 
 Companies like Netflix, Meta, and Spotify all use JWT or similar token-based authentication mechanisms.
 
-### 🔁 Redux State Management  
+### Redux State Management  
 Redux is a predictable state container widely used in enterprise-level React applications. It allows teams to:
 
 - Maintain global application state  
